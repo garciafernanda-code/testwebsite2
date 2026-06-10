@@ -1,0 +1,6 @@
+{
+  "name": "CDMX Restaurant Guide",
+  "description": "An interactive, elegant restaurant recommendation guide for Mexico City (CDMX) with detailed categorizations, neighborhoods, personal planning, and smart discovery features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
